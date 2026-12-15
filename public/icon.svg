@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" width="180" height="180">
+  <!-- 地色: アプリの FAB と同じ黄色 -->
+  <rect width="180" height="180" fill="#ffd23f"/>
+  <!-- 縦の路線: 線路記号風（黒の太線に白の破線） -->
+  <line x1="90" y1="-4" x2="90" y2="184" stroke="#1f1b16" stroke-width="26"/>
+  <line x1="90" y1="-4" x2="90" y2="184" stroke="#ffffff" stroke-width="6" stroke-dasharray="14 12" stroke-dashoffset="7"/>
+  <!-- 駅: 白塗りに黒の縁取り -->
+  <circle cx="90" cy="90" r="36" fill="#ffffff" stroke="#1f1b16" stroke-width="14"/>
+</svg>
